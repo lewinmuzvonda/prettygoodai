@@ -18,10 +18,8 @@ import threading
 import time
 
 from src import config
-from src.analysis import judge as judge_mod
-from src.analysis import report as report_mod
-from src.analysis import transcribe as transcribe_mod
-from src.persona import get_scenario, load_scenarios
+from src.analysis import pipeline
+from src.persona import load_scenarios
 
 
 def cmd_list(_args):
@@ -153,41 +151,15 @@ def cmd_analyze(_args):
 
 
 def _analyze():
-    records = []
-    for path in sorted(config.CALLS_DIR.glob("*.call.json")):
-        records.append(json.loads(path.read_text()))
-    records = [r for r in records if r.get("status") == "completed" or r.get("recording")]
-    if not records:
-        print("No completed call records found. Nothing to analyze.")
-        return
+    pipeline.analyze_all(progress=print)
 
-    records.sort(key=lambda r: r.get("created_at", ""))
-    all_bugs, quality, index = [], [], []
 
-    for i, record in enumerate(records, 1):
-        call_id = f"transcript-{i:02d}"
-        scenario = get_scenario(record["scenario_id"])
-        print(f"[{i}/{len(records)}] {call_id}  ({record['scenario_id']})")
-
-        canon = transcribe_mod.canonical_transcript(record)
-        text = transcribe_mod.render_transcript(canon["turns"])
-        (config.TRANSCRIPTS_DIR / f"{call_id}.txt").write_text(text)
-        (config.TRANSCRIPTS_DIR / f"{call_id}.json").write_text(json.dumps(canon["turns"], indent=2))
-        index.append({"call_id": call_id, "tag": record["tag"], "scenario_id": record["scenario_id"],
-                      "transcript_source": canon["source"]})
-
-        if not canon["turns"]:
-            print("    empty transcript — skipping judge")
-            continue
-        verdict = judge_mod.judge_call(call_id, scenario, text)
-        all_bugs.extend(verdict["bugs"])
-        quality.append({"call_id": call_id, "scenario_id": scenario.id, "quality": verdict.get("quality", {})})
-        print(f"    {len(verdict['bugs'])} issue(s)")
-
-    (config.TRANSCRIPTS_DIR / "index.json").write_text(json.dumps(index, indent=2))
-    dest = config.ROOT / "docs" / "bug_report.md"
-    report_mod.write_report(all_bugs, quality, dest)
-    print(f"\nBug report written to {dest}  ({len(all_bugs)} issues across {len(quality)} calls)")
+def cmd_ui(_args):
+    import os
+    import uvicorn
+    port = int(os.getenv("UI_PORT", "8000"))
+    print(f"Control API on :{port}  (the Angular UI talks to this; see ui/ + docker-compose.yml)")
+    uvicorn.run("src.web:app", host="0.0.0.0", port=port, log_level="info")
 
 
 def main():
@@ -196,6 +168,7 @@ def main():
 
     sub.add_parser("preflight")
     sub.add_parser("serve")
+    sub.add_parser("ui")
     sub.add_parser("list")
     sub.add_parser("analyze")
 
@@ -206,12 +179,12 @@ def main():
 
     # Allow `python run.py --scenarios all` as shorthand for the call command.
     argv = sys.argv[1:]
-    if argv and argv[0] not in {"preflight", "serve", "list", "analyze", "call", "-h", "--help"}:
+    if argv and argv[0] not in {"preflight", "serve", "ui", "list", "analyze", "call", "-h", "--help"}:
         argv = ["call"] + argv
 
     args = parser.parse_args(argv)
     dispatch = {
-        "preflight": cmd_preflight, "serve": cmd_serve, "list": cmd_list,
+        "preflight": cmd_preflight, "serve": cmd_serve, "ui": cmd_ui, "list": cmd_list,
         "call": cmd_call, "analyze": cmd_analyze,
     }
     if not args.command:

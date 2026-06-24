@@ -1,0 +1,10 @@
+.git
+.venv
+__pycache__
+*.pyc
+ui
+artifacts/recordings/*.wav
+node_modules
+.env
+.DS_Store
+scratchpad

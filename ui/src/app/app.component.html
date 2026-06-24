@@ -1,0 +1,176 @@
+<header class="topbar">
+  <div class="brand">
+    <span class="dot"></span>
+    <div>
+      <h1>Patient Simulator</h1>
+      <p>Voice-agent assessment console</p>
+    </div>
+  </div>
+
+  <div class="status" *ngIf="state() as s">
+    <span class="pill" [class.ok]="s.bridge_reachable" [class.bad]="!s.bridge_reachable">
+      bridge {{ s.bridge_reachable ? 'online' : 'offline' }}
+    </span>
+    <span class="meta">{{ s.model }} · {{ s.voice }}</span>
+  </div>
+</header>
+
+<nav class="tabs">
+  <button [class.active]="tab() === 'overview'" (click)="setTab('overview')">Overview</button>
+  <button [class.active]="tab() === 'calls'" (click)="setTab('calls')">
+    Calls <span class="count">{{ calls().length }}</span>
+  </button>
+  <button [class.active]="tab() === 'bugs'" (click)="setTab('bugs')">
+    Findings <span class="count">{{ report()?.summary?.total || 0 }}</span>
+  </button>
+  <button [class.active]="tab() === 'scenarios'" (click)="setTab('scenarios')">
+    Scenarios <span class="count">{{ scenarios().length }}</span>
+  </button>
+</nav>
+
+<div class="banner err" *ngIf="error() as e">{{ e }} <button (click)="error.set(null)">✕</button></div>
+
+<main>
+  <section *ngIf="tab() === 'overview'" class="grid">
+    <div class="cards" *ngIf="state() as s">
+      <div class="card stat">
+        <span class="k">Calls</span><span class="v">{{ s.counts.calls }}</span>
+      </div>
+      <div class="card stat">
+        <span class="k">Recordings</span><span class="v">{{ s.counts.recordings_mp3 }}</span>
+      </div>
+      <div class="card stat">
+        <span class="k">Transcripts</span><span class="v">{{ s.counts.transcripts }}</span>
+      </div>
+      <div class="card stat" *ngIf="report() as r">
+        <span class="k">Findings</span><span class="v">{{ r.summary.total }}</span>
+      </div>
+    </div>
+
+    <div class="card sev" *ngIf="report() as r">
+      <h3>Findings by severity</h3>
+      <div class="sevbars">
+        <div class="sevrow"><span class="lbl high">High</span><span class="bar"><i class="high" [style.width.%]="r.summary.total ? r.summary.High / r.summary.total * 100 : 0"></i></span><span class="n">{{ r.summary.High }}</span></div>
+        <div class="sevrow"><span class="lbl med">Medium</span><span class="bar"><i class="med" [style.width.%]="r.summary.total ? r.summary.Medium / r.summary.total * 100 : 0"></i></span><span class="n">{{ r.summary.Medium }}</span></div>
+        <div class="sevrow"><span class="lbl low">Low</span><span class="bar"><i class="low" [style.width.%]="r.summary.total ? r.summary.Low / r.summary.total * 100 : 0"></i></span><span class="n">{{ r.summary.Low }}</span></div>
+      </div>
+    </div>
+
+    <div class="card actions">
+      <h3>Run</h3>
+      <div class="row">
+        <input [(ngModel)]="runSelector" placeholder="mvp · all · scenario id" />
+        <button class="primary" (click)="runBatch()" [disabled]="!state()?.bridge_reachable">Place calls</button>
+        <button (click)="runAnalyze()">Re-analyze</button>
+      </div>
+      <p class="hint" *ngIf="!state()?.bridge_reachable">
+        Calls disabled — start the bridge and set <code>PUBLIC_WS_URL</code> to a live tunnel.
+      </p>
+    </div>
+
+    <div class="card config" *ngIf="state() as s">
+      <h3>Configuration</h3>
+      <dl>
+        <dt>Caller</dt><dd>{{ s.caller_number }}</dd>
+        <dt>Assessment line</dt><dd>{{ s.assessment_number }}</dd>
+        <dt>Judge</dt><dd>{{ s.judge_model }}</dd>
+        <dt>Tunnel</dt><dd class="mono">{{ s.public_ws_url }}</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section *ngIf="tab() === 'calls'" class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Scenario</th><th>Status</th><th>Duration</th><th>Turns (a/p)</th><th>Ended</th><th>Recording</th><th></th></tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let c of calls()" (click)="openCall(c)" class="clickable">
+          <td><strong>{{ c.scenario_id }}</strong><br /><span class="sub">{{ c.tag }}</span></td>
+          <td><span class="tag" [class.ok]="c.status === 'completed'">{{ c.status }}</span></td>
+          <td>{{ duration(c.duration_seconds) }}</td>
+          <td>{{ c.agent_turns ?? '—' }} / {{ c.patient_turns ?? '—' }}</td>
+          <td class="sub">{{ c.ended_reason || '—' }}</td>
+          <td>
+            <audio *ngIf="c.mp3" controls preload="none" [src]="recordingUrl(c.mp3)" (click)="$event.stopPropagation()"></audio>
+            <span *ngIf="!c.mp3" class="sub">—</span>
+          </td>
+          <td><span class="chev">›</span></td>
+        </tr>
+        <tr *ngIf="!calls().length"><td colspan="7" class="empty">No calls yet.</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section *ngIf="tab() === 'bugs'" class="bugs">
+    <div class="filters">
+      <button [class.active]="severityFilter() === 'all'" (click)="severityFilter.set('all')">All</button>
+      <button [class.active]="severityFilter() === 'High'" (click)="severityFilter.set('High')">High</button>
+      <button [class.active]="severityFilter() === 'Medium'" (click)="severityFilter.set('Medium')">Medium</button>
+      <button [class.active]="severityFilter() === 'Low'" (click)="severityFilter.set('Low')">Low</button>
+    </div>
+    <article class="bug" *ngFor="let b of filteredBugs()">
+      <header>
+        <span class="sevtag" [ngClass]="b.severity.toLowerCase()">{{ b.severity }}</span>
+        <h3>{{ b.title }}</h3>
+        <span class="anchor">{{ b.call_id }} &#64; {{ b.anchor }}</span>
+      </header>
+      <p class="quote" *ngIf="b.excerpt">“{{ b.excerpt }}”</p>
+      <div class="kv"><span>What happened</span><p>{{ b.what_happened }}</p></div>
+      <div class="kv"><span>Why it matters</span><p>{{ b.why_it_matters }}</p></div>
+      <div class="kv"><span>Expected</span><p>{{ b.expected_behaviour }}</p></div>
+      <footer>
+        <span class="cat">{{ b.category }}</span>
+        <span class="review" *ngIf="b.needs_human_review">needs human review</span>
+      </footer>
+    </article>
+    <p class="empty" *ngIf="!filteredBugs().length">No findings at this severity.</p>
+  </section>
+
+  <section *ngIf="tab() === 'scenarios'" class="scenarios">
+    <article class="scen" *ngFor="let s of scenarios()">
+      <header><h3>{{ s.id }}</h3><span class="fam">{{ s.family }}</span></header>
+      <p class="persona">{{ s.persona }}</p>
+      <p class="obj"><span>Objective</span> {{ s.objective }}</p>
+    </article>
+  </section>
+</main>
+
+<div class="drawer-scrim" *ngIf="selected()" (click)="closeCall()"></div>
+<aside class="drawer" *ngIf="selected() as c">
+  <header>
+    <div>
+      <h2>{{ c.scenario_id }}</h2>
+      <p class="sub">{{ c.tag }} · {{ duration(c.duration_seconds) }} · {{ c.status }}</p>
+    </div>
+    <button class="x" (click)="closeCall()">✕</button>
+  </header>
+
+  <audio *ngIf="c.mp3" controls [src]="recordingUrl(c.mp3)" class="player"></audio>
+
+  <div class="findings" *ngIf="bugsForCall(c.call_id).length">
+    <h4>Findings ({{ bugsForCall(c.call_id).length }})</h4>
+    <div class="mini" *ngFor="let b of bugsForCall(c.call_id)">
+      <span class="sevtag" [ngClass]="b.severity.toLowerCase()">{{ b.severity }}</span>
+      <span>{{ b.title }}</span>
+    </div>
+  </div>
+
+  <div class="convo">
+    <p *ngIf="transcriptLoading()" class="empty">Loading transcript…</p>
+    <p *ngIf="!transcriptLoading() && !transcript()" class="empty">No transcript — run analyze.</p>
+    <div class="turn" *ngFor="let turn of transcript()?.turns" [ngClass]="turn.speaker">
+      <span class="who">{{ turn.speaker }}</span>
+      <div class="bubble"><span class="ts">{{ turn.t }}</span>{{ turn.text }}</div>
+    </div>
+  </div>
+</aside>
+
+<div class="job" *ngIf="job() as j">
+  <header>
+    <strong>{{ j.kind }}</strong>
+    <span class="jstatus" [ngClass]="j.status">{{ j.status }}</span>
+    <button class="x" (click)="dismissJob()">✕</button>
+  </header>
+  <pre>{{ j.log.slice(-8).join('\n') }}</pre>
+</div>
