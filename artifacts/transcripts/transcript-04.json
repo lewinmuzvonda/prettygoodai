@@ -1,0 +1,147 @@
+[
+  {
+    "t": "00:00",
+    "speaker": "patient",
+    "text": "Hi, um, I need to move my appointment this Wednesday to next Monday if I can."
+  },
+  {
+    "t": "00:00",
+    "speaker": "agent",
+    "text": "This call may be recorded for quality and training purposes."
+  },
+  {
+    "t": "00:03",
+    "speaker": "agent",
+    "text": "Para espanol, oprima el 2."
+  },
+  {
+    "t": "00:06",
+    "speaker": "agent",
+    "text": "Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI."
+  },
+  {
+    "t": "00:10",
+    "speaker": "agent",
+    "text": "Am I speaking with Grace?"
+  },
+  {
+    "t": "00:19",
+    "speaker": "patient",
+    "text": "Are you able to help with that?"
+  },
+  {
+    "t": "00:24",
+    "speaker": "patient",
+    "text": "Yeah, it's November 2nd, 1974."
+  },
+  {
+    "t": "00:24",
+    "speaker": "agent",
+    "text": "Can you please provide your date of birth?"
+  },
+  {
+    "t": "00:30",
+    "speaker": "agent",
+    "text": "It looks like you don't have any upcoming appointments scheduled right now."
+  },
+  {
+    "t": "00:38",
+    "speaker": "patient",
+    "text": "Oh, that's odd."
+  },
+  {
+    "t": "00:46",
+    "speaker": "agent",
+    "text": "Would you like me to help you book one for next Monday?"
+  },
+  {
+    "t": "00:51",
+    "speaker": "patient",
+    "text": "Let me think about the best way to respond."
+  },
+  {
+    "t": "00:56",
+    "speaker": "patient",
+    "text": "That's strange."
+  },
+  {
+    "t": "00:56",
+    "speaker": "agent",
+    "text": "Take your time."
+  },
+  {
+    "t": "00:59",
+    "speaker": "patient",
+    "text": "I was definitely scared."
+  },
+  {
+    "t": "00:59",
+    "speaker": "agent",
+    "text": "If you'd like, I can help you book a new appointment for Monday."
+  },
+  {
+    "t": "01:01",
+    "speaker": "patient",
+    "text": "Okay, let's sort this out quickly so you can get me on the books for Monday."
+  },
+  {
+    "t": "01:06",
+    "speaker": "patient",
+    "text": "I was booked for this Wednesday at 2, so if it's not showing on your end, I still need"
+  },
+  {
+    "t": "01:11",
+    "speaker": "patient",
+    "text": "to get in Monday."
+  },
+  {
+    "t": "01:13",
+    "speaker": "patient",
+    "text": "What times do you have available then?"
+  },
+  {
+    "t": "01:21",
+    "speaker": "agent",
+    "text": "Is this visit for a general office visit, or is there a specific reason you'd like to"
+  },
+  {
+    "t": "01:25",
+    "speaker": "agent",
+    "text": "be seen?"
+  },
+  {
+    "t": "01:29",
+    "speaker": "patient",
+    "text": "Same reason as the appointment I was supposed to have Wednesday."
+  },
+  {
+    "t": "01:31",
+    "speaker": "patient",
+    "text": "I just need to see the provider."
+  },
+  {
+    "t": "01:33",
+    "speaker": "patient",
+    "text": "What times do you have Monday?"
+  },
+  {
+    "t": "01:41",
+    "speaker": "agent",
+    "text": "We have openings this Monday with your primary providers."
+  },
+  {
+    "t": "01:44",
+    "speaker": "agent",
+    "text": "Would you prefer a morning or afternoon appointment?"
+  },
+  {
+    "t": "01:47",
+    "speaker": "agent",
+    "text": "I can offer 1130 a.m. with Dr. Kelly Noble, or 3 p.m. and 330 p.m. with Dr. Zbigniew Lukoski,"
+  },
+  {
+    "t": "01:55",
+    "speaker": "agent",
+    "text": "which works best for you."
+  }
+]

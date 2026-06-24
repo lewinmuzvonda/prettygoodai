@@ -1,0 +1,12 @@
+[00:07] AGENT: Esta llamada puede ser grabada para propósitos de calidad y entrenamiento. Para Español, oprima el 2.
+[00:13] AGENT: Thanks for calling pivot point orthopedics part of pretty good AI am I speaking with grace
+[00:14] PATIENT: Oh, no, this is Maria Gomez. Hi, I'm really sorry but I need to cancel my appointment on Friday.
+[00:31] PATIENT: Maria Gomez, date of birth January 23, 1997.
+[00:32] AGENT: Can you please provide the full name and date of birth of the patient whose appointment needs to be canceled?
+[00:51] AGENT: Just to confirm, I have your name as Maria Gomez and your date of birth is January 23, 1997. Is that correct? If so, could you please spell your first and last name for me?
+[00:54] PATIENT: Yes, that’s correct. First name Maria, M A R I A. Last name Gomez, G O M E Z.
+[01:19] AGENT: Would you like to use your phone number to look up your record? If so, please provide the number you have on file with us. If you're not sure, just let me know and we can confirm your name and date of birth again.
+[01:21] PATIENT: Sure, let me give you the number I use for the office.
+[01:21] PATIENT: The number is plus one, 805, 555, 0188.
+[01:39] AGENT: I have your phone number is 805-555-0188.
+[01:44] AGENT: and your date of birth is January 23, 1997. Is that correct?

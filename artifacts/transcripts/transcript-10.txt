@@ -1,0 +1,32 @@
+[00:00] PATIENT: Uh, no, this is Tom Fletcher.
+[00:00] AGENT: This call may be recorded for quality and training purposes.
+[00:03] AGENT: Para español, oprima el dos.
+[00:06] AGENT: Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI.
+[00:10] AGENT: Am I speaking with Grace?
+[00:16] PATIENT: Hi.
+[00:17] PATIENT: Can you book me in for 25 o'clock on the 31st of February?
+[00:23] AGENT: I can help with scheduling, but I'll need to verify who the appointment is for.
+[00:28] AGENT: Are you calling to book this appointment for yourself or for someone else?
+[00:30] PATIENT: It's for me, Tom Fletcher.
+[00:35] PATIENT: Date of birth is February 28th, 1985.
+[00:52] AGENT: Just to confirm, I have your name as Tom Fletcher and your date of birth as February 28, 1985.
+[00:58] AGENT: Is that correct?
+[00:59] AGENT: If so, could you please spell your first and last name for me?
+[01:00] PATIENT: Yeah, Tom Fletcher, T-O-M-F-L-E-T-C-H-E-R.
+[01:18] AGENT: Would you like to use your phone number to look up your record?
+[01:21] AGENT: If so, please tell me the number you have on file with us.
+[01:24] AGENT: If you're not sure, just confirm your first and last name and date of birth for me one more time.
+[01:30] PATIENT: Uh, sure.
+[01:31] PATIENT: Use my phone number.
+[01:32] PATIENT: It's plus 1-805-555-0155.
+[01:33] PATIENT: Yes, that's correct.
+[01:34] PATIENT: I was hoping to book 25 o'clock on the 31st of February.
+[01:46] AGENT: I have your phone number as 805-555-0155 and your date of birth as February 28, 1985.
+[01:55] AGENT: Is that correct?
+[02:03] PATIENT: But if that doesn't work, I can take a normal available time.
+[02:12] AGENT: Please provide your date of birth.
+[02:16] PATIENT: February 28th, 1985.
+[02:23] AGENT: I'm unable to verify your information right now, so I can't book the appointment myself.
+[02:28] AGENT: I can connect you to our patient support team for health.
+[02:31] AGENT: Would you like me to transfer you?
+[02:33] PATIENT: Yes, that's correct, Tom Fletcher, T-O-M-F-L-E-T-C-H-E-R.

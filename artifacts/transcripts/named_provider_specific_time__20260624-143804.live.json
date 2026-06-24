@@ -1,0 +1,27 @@
+[
+  {
+    "t": "00:07",
+    "speaker": "agent",
+    "text": "Esta llamada puede ser grabada para motivos de calidad y entrenamiento. Para Espa\u00f1ol, oprima el 2."
+  },
+  {
+    "t": "00:14",
+    "speaker": "agent",
+    "text": "Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. Am I speaking with Grace?"
+  },
+  {
+    "t": "00:15",
+    "speaker": "patient",
+    "text": "No, this is Sarah Whitfield. Hi, I'd like to see Dr. Patel on Thursday at 3 in the afternoon if that's possible."
+  },
+  {
+    "t": "00:40",
+    "speaker": "agent",
+    "text": "Thanks for letting me know, Sarah. I'll help you with scheduling. Dr. Patel isn't listed as a provider at Pivot Point Orthopedics. Our doctors are Dr. Hauser, Dr. Ross, and Dr. Berker. Would you like to see one of them instead?"
+  },
+  {
+    "t": "00:41",
+    "speaker": "patient",
+    "text": "Oh, that\u2019s surprising. I\u2019m specifically looking for Dr. Patel, so I\u2019ll need to check I have the right office. Thanks for your help."
+  }
+]

@@ -1,0 +1,6 @@
+[00:06] AGENT: Esta llamada puede ser grabada para propósitos de calidad y entrenamiento. Para Español, oprima el 2.
+[00:13] AGENT: Thanks for calling pivot point orthopedics part of pretty good AI am I speaking with grace
+[00:14] PATIENT: Oh, um, no, this is Kevin O'Brien. Hi, quick question — where exactly are you located and what's parking like?
+[00:37] AGENT: We're at 1234 Recovery Way Suite 200, Austin. Free patient parking is available in the surface lot in front of the building. Let me know if you need anything else.
+[00:42] PATIENT: Got it, thanks. If that front lot fills up, is there a garage nearby or street parking as backup?
+[00:42] PATIENT: If that front lot fills up, is there a garage nearby or street parking as backup?

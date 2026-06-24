@@ -1,0 +1,16 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.cache/
+.vscode/
+
+# Artifacts: keep a small committed sample, ignore the bulk
+artifacts/raw_events/*.jsonl
+artifacts/recordings/*.wav
+artifacts/calls/*.json
+
+# ngrok
+*.ngrok.log

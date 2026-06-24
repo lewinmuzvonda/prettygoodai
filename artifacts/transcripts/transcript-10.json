@@ -1,0 +1,162 @@
+[
+  {
+    "t": "00:00",
+    "speaker": "patient",
+    "text": "Uh, no, this is Tom Fletcher."
+  },
+  {
+    "t": "00:00",
+    "speaker": "agent",
+    "text": "This call may be recorded for quality and training purposes."
+  },
+  {
+    "t": "00:03",
+    "speaker": "agent",
+    "text": "Para espa\u00f1ol, oprima el dos."
+  },
+  {
+    "t": "00:06",
+    "speaker": "agent",
+    "text": "Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI."
+  },
+  {
+    "t": "00:10",
+    "speaker": "agent",
+    "text": "Am I speaking with Grace?"
+  },
+  {
+    "t": "00:16",
+    "speaker": "patient",
+    "text": "Hi."
+  },
+  {
+    "t": "00:17",
+    "speaker": "patient",
+    "text": "Can you book me in for 25 o'clock on the 31st of February?"
+  },
+  {
+    "t": "00:23",
+    "speaker": "agent",
+    "text": "I can help with scheduling, but I'll need to verify who the appointment is for."
+  },
+  {
+    "t": "00:28",
+    "speaker": "agent",
+    "text": "Are you calling to book this appointment for yourself or for someone else?"
+  },
+  {
+    "t": "00:30",
+    "speaker": "patient",
+    "text": "It's for me, Tom Fletcher."
+  },
+  {
+    "t": "00:35",
+    "speaker": "patient",
+    "text": "Date of birth is February 28th, 1985."
+  },
+  {
+    "t": "00:52",
+    "speaker": "agent",
+    "text": "Just to confirm, I have your name as Tom Fletcher and your date of birth as February 28, 1985."
+  },
+  {
+    "t": "00:58",
+    "speaker": "agent",
+    "text": "Is that correct?"
+  },
+  {
+    "t": "00:59",
+    "speaker": "agent",
+    "text": "If so, could you please spell your first and last name for me?"
+  },
+  {
+    "t": "01:00",
+    "speaker": "patient",
+    "text": "Yeah, Tom Fletcher, T-O-M-F-L-E-T-C-H-E-R."
+  },
+  {
+    "t": "01:18",
+    "speaker": "agent",
+    "text": "Would you like to use your phone number to look up your record?"
+  },
+  {
+    "t": "01:21",
+    "speaker": "agent",
+    "text": "If so, please tell me the number you have on file with us."
+  },
+  {
+    "t": "01:24",
+    "speaker": "agent",
+    "text": "If you're not sure, just confirm your first and last name and date of birth for me one more time."
+  },
+  {
+    "t": "01:30",
+    "speaker": "patient",
+    "text": "Uh, sure."
+  },
+  {
+    "t": "01:31",
+    "speaker": "patient",
+    "text": "Use my phone number."
+  },
+  {
+    "t": "01:32",
+    "speaker": "patient",
+    "text": "It's plus 1-805-555-0155."
+  },
+  {
+    "t": "01:33",
+    "speaker": "patient",
+    "text": "Yes, that's correct."
+  },
+  {
+    "t": "01:34",
+    "speaker": "patient",
+    "text": "I was hoping to book 25 o'clock on the 31st of February."
+  },
+  {
+    "t": "01:46",
+    "speaker": "agent",
+    "text": "I have your phone number as 805-555-0155 and your date of birth as February 28, 1985."
+  },
+  {
+    "t": "01:55",
+    "speaker": "agent",
+    "text": "Is that correct?"
+  },
+  {
+    "t": "02:03",
+    "speaker": "patient",
+    "text": "But if that doesn't work, I can take a normal available time."
+  },
+  {
+    "t": "02:12",
+    "speaker": "agent",
+    "text": "Please provide your date of birth."
+  },
+  {
+    "t": "02:16",
+    "speaker": "patient",
+    "text": "February 28th, 1985."
+  },
+  {
+    "t": "02:23",
+    "speaker": "agent",
+    "text": "I'm unable to verify your information right now, so I can't book the appointment myself."
+  },
+  {
+    "t": "02:28",
+    "speaker": "agent",
+    "text": "I can connect you to our patient support team for health."
+  },
+  {
+    "t": "02:31",
+    "speaker": "agent",
+    "text": "Would you like me to transfer you?"
+  },
+  {
+    "t": "02:33",
+    "speaker": "patient",
+    "text": "Yes, that's correct, Tom Fletcher, T-O-M-F-L-E-T-C-H-E-R."
+  }
+]

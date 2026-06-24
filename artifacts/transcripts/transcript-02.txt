@@ -1,0 +1,38 @@
+[00:00] PATIENT: Hi, I'm a new patient and I'd like to book a checkup some weekday morning.
+[00:00] AGENT: This call may be recorded for quality and training purposes.
+[00:03] AGENT: Para espanol, oprima el 2.
+[00:06] AGENT: Thanks for calling Pivot Point Orthopedics,
+[00:08] AGENT: part of Pretty Good AI.
+[00:10] AGENT: Am I speaking with Grace?
+[00:18] PATIENT: And no, this is Tendai Moyo.
+[00:22] AGENT: Thanks for letting me know, Tendai.
+[00:24] AGENT: Are you calling to schedule this appointment for yourself
+[00:27] AGENT: or for someone else?
+[00:30] AGENT: Please provide your date of birth.
+[00:30] PATIENT: For myself, just a routine checkup, no urgent symptoms.
+[00:40] PATIENT: It's March 12th, 1985.
+[00:47] AGENT: Just to confirm, I have your name as Tendai Moyo
+[00:50] AGENT: and your date of birth as March 12, 1985.
+[00:53] AGENT: Is that correct?
+[00:54] AGENT: If so, could you please spell your first and last name
+[00:57] AGENT: for me?
+[01:00] PATIENT: Yes, that's correct. First name Tendai, T-E-N-D-A-I. Last name Moyo, M-O-Y-O.
+[01:00] AGENT: Would you like to use your phone number to look up your record?
+[01:09] PATIENT: Yes, my phone number is plus 1-805-555-0142.
+[01:16] AGENT: If so, please provide the number you have on file with us.
+[01:20] AGENT: If you're not sure, just let me know.
+[01:31] AGENT: I have your phone number as 805-555-0142
+[01:39] PATIENT: Yes, that's correct. A weekday morning works well for me.
+[01:39] AGENT: and your date of birth as March 12, 1985.
+[01:42] AGENT: Is that correct?
+[01:52] AGENT: I can't perceive further right now,
+[01:55] AGENT: but I can make sure our clinic support team follows up
+[01:57] AGENT: with you.
+[01:58] AGENT: Please hold on while I document your request for a weekday
+[02:00] AGENT: morning checkup.
+[02:02] AGENT: Connecting you to a representative.
+[02:04] AGENT: Please wait.
+[02:06] AGENT: Hello, you've reached the Pretty Good AI test line.
+[02:09] PATIENT: Yes, that's correct.
+[02:09] AGENT: Goodbye.
+[02:16] PATIENT: Yes, my phone number is plus 1-805-555-0142.

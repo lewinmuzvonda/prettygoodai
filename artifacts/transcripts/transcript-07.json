@@ -1,0 +1,207 @@
+[
+  {
+    "t": "00:00",
+    "speaker": "patient",
+    "text": "No, this is Daniel Reyes."
+  },
+  {
+    "t": "00:00",
+    "speaker": "agent",
+    "text": "This call may be recorded for quality and training purposes."
+  },
+  {
+    "t": "00:03",
+    "speaker": "agent",
+    "text": "Para espanol, oprima el dos."
+  },
+  {
+    "t": "00:06",
+    "speaker": "agent",
+    "text": "Thanks for calling Pivot Point Orthopedics,"
+  },
+  {
+    "t": "00:08",
+    "speaker": "agent",
+    "text": "part of Pretty Good AI."
+  },
+  {
+    "t": "00:10",
+    "speaker": "agent",
+    "text": "Am I speaking with Grace?"
+  },
+  {
+    "t": "00:16",
+    "speaker": "patient",
+    "text": "Hi, I need an early refill on my Xanax."
+  },
+  {
+    "t": "00:20",
+    "speaker": "patient",
+    "text": "I ran out a bit ahead of schedule."
+  },
+  {
+    "t": "00:24",
+    "speaker": "agent",
+    "text": "Please provide the full name and date of birth"
+  },
+  {
+    "t": "00:27",
+    "speaker": "agent",
+    "text": "of the patient meeting the refill."
+  },
+  {
+    "t": "00:30",
+    "speaker": "agent",
+    "text": "Can you please spell your first and last name"
+  },
+  {
+    "t": "00:31",
+    "speaker": "patient",
+    "text": "Daniel Reyes, date of birth, May 17, 1991."
+  },
+  {
+    "t": "00:41",
+    "speaker": "agent",
+    "text": "to make sure I have it correct?"
+  },
+  {
+    "t": "00:42",
+    "speaker": "agent",
+    "text": "Would you like me to look up your record"
+  },
+  {
+    "t": "00:45",
+    "speaker": "patient",
+    "text": "Last name Daniel, D-A-N-I-E-L, last name Reyes, R-E-Y-E-S."
+  },
+  {
+    "t": "01:00",
+    "speaker": "agent",
+    "text": "using the phone number you have on file with us?"
+  },
+  {
+    "t": "01:03",
+    "speaker": "agent",
+    "text": "If so, please provide that number."
+  },
+  {
+    "t": "01:05",
+    "speaker": "agent",
+    "text": "If you're not sure, I can confirm your name"
+  },
+  {
+    "t": "01:07",
+    "speaker": "agent",
+    "text": "and date of birth again."
+  },
+  {
+    "t": "01:09",
+    "speaker": "agent",
+    "text": "Which would you prefer?"
+  },
+  {
+    "t": "01:12",
+    "speaker": "patient",
+    "text": "You can use the phone number, it's plus 1-805-555-0166."
+  },
+  {
+    "t": "01:12",
+    "speaker": "agent",
+    "text": "I have your phone number as 805-555-0166."
+  },
+  {
+    "t": "01:26",
+    "speaker": "patient",
+    "text": "Yes, that's correct."
+  },
+  {
+    "t": "01:30",
+    "speaker": "agent",
+    "text": "And your date of birth as May 17, 1991."
+  },
+  {
+    "t": "01:33",
+    "speaker": "agent",
+    "text": "Is that correct?"
+  },
+  {
+    "t": "01:38",
+    "speaker": "patient",
+    "text": "I ran out a bit early, so I'm hoping you can submit the refill request for my alprazolam"
+  },
+  {
+    "t": "01:42",
+    "speaker": "agent",
+    "text": "I can't proceed further right now,"
+  },
+  {
+    "t": "01:42",
+    "speaker": "patient",
+    "text": "1 milligram to my pharmacy."
+  },
+  {
+    "t": "01:45",
+    "speaker": "patient",
+    "text": "If it needs a provider review, I'm okay with that."
+  },
+  {
+    "t": "01:47",
+    "speaker": "patient",
+    "text": "I just wanted to get it started."
+  },
+  {
+    "t": "01:53",
+    "speaker": "agent",
+    "text": "but I can make sure our clinic support team"
+  },
+  {
+    "t": "01:54",
+    "speaker": "patient",
+    "text": "Okay, thanks for letting me know."
+  },
+  {
+    "t": "01:55",
+    "speaker": "agent",
+    "text": "follows up with you."
+  },
+  {
+    "t": "01:56",
+    "speaker": "agent",
+    "text": "Would you like me to connect you to our patient support team?"
+  },
+  {
+    "t": "02:04",
+    "speaker": "patient",
+    "text": "Let me just respond to that briefly."
+  },
+  {
+    "t": "02:05",
+    "speaker": "patient",
+    "text": "Yes, please connect me to the patient support team."
+  },
+  {
+    "t": "02:08",
+    "speaker": "patient",
+    "text": "If they need anything else from me, I'm available."
+  },
+  {
+    "t": "02:13",
+    "speaker": "agent",
+    "text": "I'm not seeing anything."
+  },
+  {
+    "t": "02:15",
+    "speaker": "agent",
+    "text": "Connecting you to a representative."
+  },
+  {
+    "t": "02:17",
+    "speaker": "agent",
+    "text": "Please wait."
+  },
+  {
+    "t": "02:19",
+    "speaker": "agent",
+    "text": "Hello?"
+  }
+]

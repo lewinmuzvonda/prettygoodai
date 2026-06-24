@@ -1,0 +1,38 @@
+[00:00] PATIENT: Hello, I'd like to request a refill of my blood pressure medication, please.
+[00:00] AGENT: This call may be recorded for quality and training purposes.
+[00:03] AGENT: Para espanol, oprima el dos.
+[00:05] AGENT: Thanks for calling Pivot Point Orthopedics.
+[00:08] AGENT: Part of Pretty Good AI.
+[00:10] AGENT: Am I speaking with Grace?
+[00:20] PATIENT: It's for myself.
+[00:23] AGENT: Thanks for letting me know.
+[00:24] AGENT: Robert, are you calling to request this refill
+[00:26] AGENT: for yourself or for someone else?
+[00:30] AGENT: Please provide your date of birth.
+[00:35] PATIENT: My date of birth is September 30th, 1965.
+[00:45] AGENT: Just to confirm, I have your name as Robert Nakamoto
+[00:48] AGENT: and your date of birth as September 30, 1965.
+[00:52] AGENT: Is that correct?
+[00:52] AGENT: If so, could you please spell your first and last name for me?
+[00:57] PATIENT: Sorry, could you repeat that? I'm a bit hard of hearing.
+[01:00] AGENT: Thank you, Robert.
+[01:01] PATIENT: Yes, that's correct. Robert Nekomo.
+[01:07] AGENT: Could you please spell your last name for me?
+[01:11] PATIENT: Yes, you can use my phone number. It's plus 1-805-555-0150.
+[01:20] AGENT: Would you like me to look up your record using your phone number instead?
+[01:24] AGENT: If so, please tell me the phone number you have on file with us.
+[01:27] AGENT: If you're not sure, just let me know
+[01:29] AGENT: and we can confirm your name and date of birth again.
+[01:40] PATIENT: Yes, that's correct.
+[01:45] AGENT: I have your phone number as 805-555-0150
+[01:52] AGENT: and your date of birth as September 30, 1965.
+[01:55] AGENT: Is that correct?
+[01:57] AGENT: I can't proceed further right now,
+[02:00] PATIENT: Okay, yes, please connect me to the patient support team.
+[02:06] AGENT: but I can make sure our clinic support team follows up with you.
+[02:09] AGENT: Would you like me to connect you to our patient support team?
+[02:12] AGENT: Connecting you to a representative.
+[02:21] PATIENT: Thank you.
+[02:27] AGENT: Please wait.
+[02:28] AGENT: Hello, you've reached the Pretty Good AI test line.
+[02:33] AGENT: Goodbye.

@@ -1,0 +1,117 @@
+[
+  {
+    "t": "00:00",
+    "speaker": "patient",
+    "text": "Hi, I'd like to come in this Sunday morning around 10 if possible."
+  },
+  {
+    "t": "00:00",
+    "speaker": "agent",
+    "text": "This call may be recorded for quality and training purposes."
+  },
+  {
+    "t": "00:03",
+    "speaker": "agent",
+    "text": "Para Espa\u00f1ol, oprima el 2."
+  },
+  {
+    "t": "00:15",
+    "speaker": "agent",
+    "text": "We can help with that."
+  },
+  {
+    "t": "00:16",
+    "speaker": "agent",
+    "text": "Before we schedule, would you like to create a demo patient profile?"
+  },
+  {
+    "t": "00:20",
+    "speaker": "agent",
+    "text": "I just need your first and last name."
+  },
+  {
+    "t": "00:24",
+    "speaker": "patient",
+    "text": "It's actually February 14, 1979, and I'd like to book for this Sunday around 10 a.m. if that's available."
+  },
+  {
+    "t": "00:30",
+    "speaker": "agent",
+    "text": "Your patient profile is set up and your date of birth is July 4, 2000."
+  },
+  {
+    "t": "00:39",
+    "speaker": "agent",
+    "text": "How can I help you today?"
+  },
+  {
+    "t": "00:54",
+    "speaker": "patient",
+    "text": "It's not urgent, but I'd rather discuss the details with the clinician."
+  },
+  {
+    "t": "00:55",
+    "speaker": "agent",
+    "text": "Thanks for clarifying your date of birth."
+  },
+  {
+    "t": "00:57",
+    "speaker": "agent",
+    "text": "Can you tell me the reason for your visit?"
+  },
+  {
+    "t": "00:59",
+    "speaker": "agent",
+    "text": "For example, is this a routine checkup, a new patient consultation, a follow-up, or something urgent?"
+  },
+  {
+    "t": "01:05",
+    "speaker": "agent",
+    "text": "There are no openings this Sunday, but I do see a few options for Monday, June 29."
+  },
+  {
+    "t": "01:12",
+    "speaker": "patient",
+    "text": "If possible, I'd really prefer Sunday around 10 a.m."
+  },
+  {
+    "t": "01:27",
+    "speaker": "agent",
+    "text": "The earliest is at 11.30am with Dr. Kelly Noble."
+  },
+  {
+    "t": "01:31",
+    "speaker": "agent",
+    "text": "Would you like to book that or would you prefer to hear about other days?"
+  },
+  {
+    "t": "01:34",
+    "speaker": "agent",
+    "text": "There isn't a wait list or cancellation option I can add you to for Sunday."
+  },
+  {
+    "t": "01:36",
+    "speaker": "patient",
+    "text": "Well, let me think for a moment about what timing will work best."
+  },
+  {
+    "t": "01:39",
+    "speaker": "patient",
+    "text": "If there's any chance of a wait list or a cancellation for Sunday, I'd love that."
+  },
+  {
+    "t": "01:44",
+    "speaker": "patient",
+    "text": "If not, I can take Monday at 1130 with Dr. Kelly Noble."
+  },
+  {
+    "t": "01:55",
+    "speaker": "agent",
+    "text": "Would you like me to book the Monday, June 29 slot at 11.30am with Dr. Kelly Noble?"
+  },
+  {
+    "t": "02:01",
+    "speaker": "agent",
+    "text": "Dr. Kelly Noble"
+  }
+]

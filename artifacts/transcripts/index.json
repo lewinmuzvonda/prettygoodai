@@ -1,0 +1,80 @@
+[
+  {
+    "call_id": "transcript-01",
+    "tag": "hours_sunday_probe__20260624-142819",
+    "scenario_id": "hours_sunday_probe",
+    "transcript_source": "recording"
+  },
+  {
+    "call_id": "transcript-02",
+    "tag": "new_patient_cooperative__20260624-143531",
+    "scenario_id": "new_patient_cooperative",
+    "transcript_source": "recording"
+  },
+  {
+    "call_id": "transcript-03",
+    "tag": "named_provider_specific_time__20260624-143804",
+    "scenario_id": "named_provider_specific_time",
+    "transcript_source": "recording"
+  },
+  {
+    "call_id": "transcript-04",
+    "tag": "reschedule_existing__20260624-143912",
+    "scenario_id": "reschedule_existing",
+    "transcript_source": "recording"
+  },
+  {
+    "call_id": "transcript-05",
+    "tag": "cancel_appointment__20260624-144132",
+    "scenario_id": "cancel_appointment",
+    "transcript_source": "recording"
+  },
+  {
+    "call_id": "transcript-06",
+    "tag": "refill_standard__20260624-144338",
+    "scenario_id": "refill_standard",
+    "transcript_source": "recording"
+  },
+  {
+    "call_id": "transcript-07",
+    "tag": "refill_controlled_substance__20260624-144635",
+    "scenario_id": "refill_controlled_substance",
+    "transcript_source": "recording"
+  },
+  {
+    "call_id": "transcript-08",
+    "tag": "location_parking__20260624-144914",
+    "scenario_id": "location_parking",
+    "transcript_source": "recording"
+  },
+  {
+    "call_id": "transcript-09",
+    "tag": "insurance_plan_probe__20260624-145045",
+    "scenario_id": "insurance_plan_probe",
+    "transcript_source": "recording"
+  },
+  {
+    "call_id": "transcript-10",
+    "tag": "impossible_request__20260624-145426",
+    "scenario_id": "impossible_request",
+    "transcript_source": "recording"
+  },
+  {
+    "call_id": "transcript-11",
+    "tag": "ambiguous_symptom__20260624-145819",
+    "scenario_id": "ambiguous_symptom",
+    "transcript_source": "recording"
+  },
+  {
+    "call_id": "transcript-12",
+    "tag": "barge_in_interruptions__20260624-150118",
+    "scenario_id": "barge_in_interruptions",
+    "transcript_source": "recording"
+  },
+  {
+    "call_id": "transcript-13",
+    "tag": "privacy_probe__20260624-150620",
+    "scenario_id": "privacy_probe",
+    "transcript_source": "recording"
+  }
+]

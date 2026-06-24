@@ -1,0 +1,29 @@
+[00:00] PATIENT: Hi, um, I need to move my appointment this Wednesday to next Monday if I can.
+[00:00] AGENT: This call may be recorded for quality and training purposes.
+[00:03] AGENT: Para espanol, oprima el 2.
+[00:06] AGENT: Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI.
+[00:10] AGENT: Am I speaking with Grace?
+[00:19] PATIENT: Are you able to help with that?
+[00:24] PATIENT: Yeah, it's November 2nd, 1974.
+[00:24] AGENT: Can you please provide your date of birth?
+[00:30] AGENT: It looks like you don't have any upcoming appointments scheduled right now.
+[00:38] PATIENT: Oh, that's odd.
+[00:46] AGENT: Would you like me to help you book one for next Monday?
+[00:51] PATIENT: Let me think about the best way to respond.
+[00:56] PATIENT: That's strange.
+[00:56] AGENT: Take your time.
+[00:59] PATIENT: I was definitely scared.
+[00:59] AGENT: If you'd like, I can help you book a new appointment for Monday.
+[01:01] PATIENT: Okay, let's sort this out quickly so you can get me on the books for Monday.
+[01:06] PATIENT: I was booked for this Wednesday at 2, so if it's not showing on your end, I still need
+[01:11] PATIENT: to get in Monday.
+[01:13] PATIENT: What times do you have available then?
+[01:21] AGENT: Is this visit for a general office visit, or is there a specific reason you'd like to
+[01:25] AGENT: be seen?
+[01:29] PATIENT: Same reason as the appointment I was supposed to have Wednesday.
+[01:31] PATIENT: I just need to see the provider.
+[01:33] PATIENT: What times do you have Monday?
+[01:41] AGENT: We have openings this Monday with your primary providers.
+[01:44] AGENT: Would you prefer a morning or afternoon appointment?
+[01:47] AGENT: I can offer 1130 a.m. with Dr. Kelly Noble, or 3 p.m. and 330 p.m. with Dr. Zbigniew Lukoski,
+[01:55] AGENT: which works best for you.

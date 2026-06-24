@@ -1,0 +1,12 @@
+[00:07] PATIENT: Hi, I’d like to come in this Sunday morning around 10 if possible.
+[00:07] AGENT: Esta llamada puede ser grabada para propósitos de calidad y entrenamiento. Para Español, oprima el 2.
+[00:23] PATIENT: Grace Bennett.
+[00:24] AGENT: We can help with that. Before we schedule, would you like to create a demo patient profile? I just need your first and last name.
+[00:42] AGENT: Your patient profile is set up and your date of birth is July 4, 2000. How can I help you today?
+[00:43] PATIENT: It’s actually February 14, 1979. And I’d like to book for this Sunday around 10 a.m. if that’s available.
+[01:06] AGENT: Thanks for clarifying your date of birth. Can you tell me the reason for your visit? For example, is this a routine checkup, a new patient consultation, a follow-up, or something urgent?
+[01:09] PATIENT: It’s not urgent, but I’d rather discuss the details with the clinician. If possible, I’d really prefer Sunday around 10 a.m.
+[01:37] AGENT: There are no openings this Sunday, but I do see a few options for Monday, June 29. The earliest is at 11.30 a.m. with Dr. Kelly Noble. Would you like to book that, or would you prefer to hear about other days?
+[01:38] PATIENT: Let me think for a moment about what timing will work best.
+[01:38] PATIENT: If there’s any chance of a waitlist or a cancellation for Sunday, I’d love that. If not, I can take Monday at 11:30 with Dr. Kelly Noble.
+[02:04] AGENT: There isn't a waitlist or cancellation option I can add you to for Sunday. Would you like me to book the Monday, June 29th slot at 11.30 a.m. with Dr. Kelly Noble?

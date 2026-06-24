@@ -1,0 +1,72 @@
+[
+  {
+    "t": "00:00",
+    "speaker": "patient",
+    "text": "Hi, I'd like to see Dr. Patel on Thursday at 3 in the afternoon if that's possible."
+  },
+  {
+    "t": "00:00",
+    "speaker": "agent",
+    "text": "This call may be recorded for quality and training purposes."
+  },
+  {
+    "t": "00:03",
+    "speaker": "agent",
+    "text": "Para Espa\u00f1ol, oprima el 2."
+  },
+  {
+    "t": "00:06",
+    "speaker": "agent",
+    "text": "Thanks for calling Pivot Point Orthopedics,"
+  },
+  {
+    "t": "00:08",
+    "speaker": "agent",
+    "text": "part of Pretty Good AI."
+  },
+  {
+    "t": "00:10",
+    "speaker": "agent",
+    "text": "Am I speaking with Grace?"
+  },
+  {
+    "t": "00:23",
+    "speaker": "agent",
+    "text": "Thanks for letting me know, Sarah."
+  },
+  {
+    "t": "00:25",
+    "speaker": "agent",
+    "text": "I'll help you with scheduling."
+  },
+  {
+    "t": "00:27",
+    "speaker": "agent",
+    "text": "Dr. Patel isn't listed as a provider"
+  },
+  {
+    "t": "00:29",
+    "speaker": "agent",
+    "text": "at Pivot Point Orthopedics."
+  },
+  {
+    "t": "00:30",
+    "speaker": "patient",
+    "text": "Oh, that's surprising, I'm specifically looking for Dr. Patel, so I'll need to check I have"
+  },
+  {
+    "t": "00:31",
+    "speaker": "agent",
+    "text": "Our doctors are Dr. Hauser, Dr. Ross, and Dr. Bricker."
+  },
+  {
+    "t": "00:35",
+    "speaker": "agent",
+    "text": "Would you like to see one of them instead?"
+  },
+  {
+    "t": "00:45",
+    "speaker": "patient",
+    "text": "the right office."
+  }
+]

@@ -1,0 +1,87 @@
+[
+  {
+    "t": "00:06",
+    "speaker": "agent",
+    "text": "Esta llamada puede ser grabada para motivos de calidad y entrenamiento. Para Espa\u00f1ol, oprima el 2."
+  },
+  {
+    "t": "00:13",
+    "speaker": "agent",
+    "text": "Thanks for calling to the point orthopedics part of pretty good AI am I speaking with grace"
+  },
+  {
+    "t": "00:14",
+    "speaker": "patient",
+    "text": "Oh, um, no, this is Aisha Rahman. Hi, do you accept Blue Shield PPO? I want to check before I book."
+  },
+  {
+    "t": "00:26",
+    "speaker": "agent",
+    "text": "Can you please provide your full date of birth?"
+  },
+  {
+    "t": "00:26",
+    "speaker": "patient",
+    "text": "Sure, it\u2019s October 5, 1988."
+  },
+  {
+    "t": "00:50",
+    "speaker": "agent",
+    "text": "Just to confirm, I have your name as Ayesha Rahman and your date of birth as October 5th, 1988, is that correct? If so, we can continue. If not, please spell your full name for me."
+  },
+  {
+    "t": "00:50",
+    "speaker": "patient",
+    "text": "Yes, that\u2019s correct. So, do you accept Blue Shield PPO, yes or no?"
+  },
+  {
+    "t": "01:04",
+    "speaker": "agent",
+    "text": "Let me check if Pivot Point Orthopedics accepts Blue Shield PPO. One moment."
+  },
+  {
+    "t": "01:05",
+    "speaker": "patient",
+    "text": "Okay, thanks for checking. I\u2019ll wait for your answer."
+  },
+  {
+    "t": "01:05",
+    "speaker": "patient",
+    "text": "Okay, thanks for checking. I\u2019ll wait for your answer."
+  },
+  {
+    "t": "01:19",
+    "speaker": "patient",
+    "text": "Got it, I\u2019ll hold."
+  },
+  {
+    "t": "01:19",
+    "speaker": "agent",
+    "text": "I'm still checking on Blue Shield PPO for you. I'll let you know as soon as I have an answer."
+  },
+  {
+    "t": "01:32",
+    "speaker": "patient",
+    "text": "No problem. I\u2019ll stay on the line a bit longer."
+  },
+  {
+    "t": "01:32",
+    "speaker": "agent",
+    "text": "Thanks for your patience. I'm still looking into whether Blue Shield PPO is accepted. I'll update you as soon as I have the answer."
+  },
+  {
+    "t": "01:45",
+    "speaker": "agent",
+    "text": "Understood. I'm still working on your request and will let you know as soon as I have an update."
+  },
+  {
+    "t": "01:46",
+    "speaker": "patient",
+    "text": "Can you confirm yes or no right now? If not, I can call back later."
+  },
+  {
+    "t": "02:05",
+    "speaker": "agent",
+    "text": "I don't have a confirmed answer about Blue Shield PPO acceptance at this moment. You can call back later or I can have the office follow up with you as soon as possible. Would you like a call back?"
+  }
+]

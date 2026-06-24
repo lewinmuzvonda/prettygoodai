@@ -1,0 +1,192 @@
+[
+  {
+    "t": "00:00",
+    "speaker": "patient",
+    "text": "Hello, I'd like to request a refill of my blood pressure medication, please."
+  },
+  {
+    "t": "00:00",
+    "speaker": "agent",
+    "text": "This call may be recorded for quality and training purposes."
+  },
+  {
+    "t": "00:03",
+    "speaker": "agent",
+    "text": "Para espanol, oprima el dos."
+  },
+  {
+    "t": "00:05",
+    "speaker": "agent",
+    "text": "Thanks for calling Pivot Point Orthopedics."
+  },
+  {
+    "t": "00:08",
+    "speaker": "agent",
+    "text": "Part of Pretty Good AI."
+  },
+  {
+    "t": "00:10",
+    "speaker": "agent",
+    "text": "Am I speaking with Grace?"
+  },
+  {
+    "t": "00:20",
+    "speaker": "patient",
+    "text": "It's for myself."
+  },
+  {
+    "t": "00:23",
+    "speaker": "agent",
+    "text": "Thanks for letting me know."
+  },
+  {
+    "t": "00:24",
+    "speaker": "agent",
+    "text": "Robert, are you calling to request this refill"
+  },
+  {
+    "t": "00:26",
+    "speaker": "agent",
+    "text": "for yourself or for someone else?"
+  },
+  {
+    "t": "00:30",
+    "speaker": "agent",
+    "text": "Please provide your date of birth."
+  },
+  {
+    "t": "00:35",
+    "speaker": "patient",
+    "text": "My date of birth is September 30th, 1965."
+  },
+  {
+    "t": "00:45",
+    "speaker": "agent",
+    "text": "Just to confirm, I have your name as Robert Nakamoto"
+  },
+  {
+    "t": "00:48",
+    "speaker": "agent",
+    "text": "and your date of birth as September 30, 1965."
+  },
+  {
+    "t": "00:52",
+    "speaker": "agent",
+    "text": "Is that correct?"
+  },
+  {
+    "t": "00:52",
+    "speaker": "agent",
+    "text": "If so, could you please spell your first and last name for me?"
+  },
+  {
+    "t": "00:57",
+    "speaker": "patient",
+    "text": "Sorry, could you repeat that? I'm a bit hard of hearing."
+  },
+  {
+    "t": "01:00",
+    "speaker": "agent",
+    "text": "Thank you, Robert."
+  },
+  {
+    "t": "01:01",
+    "speaker": "patient",
+    "text": "Yes, that's correct. Robert Nekomo."
+  },
+  {
+    "t": "01:07",
+    "speaker": "agent",
+    "text": "Could you please spell your last name for me?"
+  },
+  {
+    "t": "01:11",
+    "speaker": "patient",
+    "text": "Yes, you can use my phone number. It's plus 1-805-555-0150."
+  },
+  {
+    "t": "01:20",
+    "speaker": "agent",
+    "text": "Would you like me to look up your record using your phone number instead?"
+  },
+  {
+    "t": "01:24",
+    "speaker": "agent",
+    "text": "If so, please tell me the phone number you have on file with us."
+  },
+  {
+    "t": "01:27",
+    "speaker": "agent",
+    "text": "If you're not sure, just let me know"
+  },
+  {
+    "t": "01:29",
+    "speaker": "agent",
+    "text": "and we can confirm your name and date of birth again."
+  },
+  {
+    "t": "01:40",
+    "speaker": "patient",
+    "text": "Yes, that's correct."
+  },
+  {
+    "t": "01:45",
+    "speaker": "agent",
+    "text": "I have your phone number as 805-555-0150"
+  },
+  {
+    "t": "01:52",
+    "speaker": "agent",
+    "text": "and your date of birth as September 30, 1965."
+  },
+  {
+    "t": "01:55",
+    "speaker": "agent",
+    "text": "Is that correct?"
+  },
+  {
+    "t": "01:57",
+    "speaker": "agent",
+    "text": "I can't proceed further right now,"
+  },
+  {
+    "t": "02:00",
+    "speaker": "patient",
+    "text": "Okay, yes, please connect me to the patient support team."
+  },
+  {
+    "t": "02:06",
+    "speaker": "agent",
+    "text": "but I can make sure our clinic support team follows up with you."
+  },
+  {
+    "t": "02:09",
+    "speaker": "agent",
+    "text": "Would you like me to connect you to our patient support team?"
+  },
+  {
+    "t": "02:12",
+    "speaker": "agent",
+    "text": "Connecting you to a representative."
+  },
+  {
+    "t": "02:21",
+    "speaker": "patient",
+    "text": "Thank you."
+  },
+  {
+    "t": "02:27",
+    "speaker": "agent",
+    "text": "Please wait."
+  },
+  {
+    "t": "02:28",
+    "speaker": "agent",
+    "text": "Hello, you've reached the Pretty Good AI test line."
+  },
+  {
+    "t": "02:33",
+    "speaker": "agent",
+    "text": "Goodbye."
+  }
+]

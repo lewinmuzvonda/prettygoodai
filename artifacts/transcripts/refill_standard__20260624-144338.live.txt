@@ -1,0 +1,21 @@
+[00:06] AGENT: Esta llamada puede ser grabada para motivos de calidad y entrenamiento. Para Español, oprima el 2.
+[00:14] AGENT: Thanks for calling pivot point orthopedics part of pretty good AI am I speaking with grace
+[00:14] PATIENT: Um, no, this is Robert Nkomo. Hello, I'd like to request a refill of my blood pressure medication please.
+[00:29] AGENT: Thanks for letting me know. Robert, are you calling to request this refill for yourself or for someone else?
+[00:29] PATIENT: It’s for myself.
+[00:37] AGENT: Please provide your date of birth.
+[00:37] PATIENT: My date of birth is September 30, 1965.
+[00:57] AGENT: Just to confirm, I have your name as Robert Nakamo and your date of birth as September 30, 1965. Is that correct? If so, could you please spell your first and last name for me?
+[00:58] PATIENT: Sorry, could you repeat that? I’m a bit hard of hearing.
+[00:58] PATIENT: Yes, that’s correct. Robert Nkomo.
+[01:10] PATIENT: Nkomo.
+[01:11] AGENT: Thank you, Robert. Could you please spell your last name for me?
+[01:33] AGENT: Would you like me to look up your record using your phone number instead? If so, please tell me the phone number you have on file with us. If you're not sure, just let me know and we can confirm your name and date of birth again.
+[01:33] PATIENT: Yes, you can use my phone number. It’s plus one, 805, 555, 0150.
+[01:58] PATIENT: Yes, that’s correct.
+[01:59] AGENT: I have your phone number as 805-555-0150 and your date of birth as September 30th, 1965. Is that correct?
+[02:14] AGENT: I can't proceed further right now, but I can make sure our clinic support team follows up with you. Would you like me to connect you to our patient support team?
+[02:15] PATIENT: Okay, yes, please connect me to the patient support team.
+[02:15] PATIENT: Yes, please connect me to the patient support team. Thank you.
+[02:29] PATIENT: Alright, I’m waiting.
+[02:30] AGENT: connecting you to a representative. Please wait.

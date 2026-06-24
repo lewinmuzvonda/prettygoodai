@@ -1,0 +1,157 @@
+[
+  {
+    "t": "00:00",
+    "speaker": "patient",
+    "text": "Hi, yeah, I just, sorry, I need to book something this week, weekday's fine."
+  },
+  {
+    "t": "00:00",
+    "speaker": "agent",
+    "text": "This call may be recorded for quality and training purposes."
+  },
+  {
+    "t": "00:03",
+    "speaker": "agent",
+    "text": "Para espa\u00f1ol, oprima el 2."
+  },
+  {
+    "t": "00:06",
+    "speaker": "agent",
+    "text": "Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI."
+  },
+  {
+    "t": "00:10",
+    "speaker": "agent",
+    "text": "Am I speaking with Grace?"
+  },
+  {
+    "t": "00:30",
+    "speaker": "patient",
+    "text": "Yeah, it's 1992-1201."
+  },
+  {
+    "t": "00:31",
+    "speaker": "agent",
+    "text": "Please provide your date of birth."
+  },
+  {
+    "t": "00:46",
+    "speaker": "agent",
+    "text": "Thanks."
+  },
+  {
+    "t": "00:47",
+    "speaker": "agent",
+    "text": "What type of appointment do you need?"
+  },
+  {
+    "t": "00:49",
+    "speaker": "agent",
+    "text": "Is this for a new patient consultation, a follow-up, a routine office visit, or something urgent?"
+  },
+  {
+    "t": "00:50",
+    "speaker": "patient",
+    "text": "Sorry, I don't really know the category."
+  },
+  {
+    "t": "01:00",
+    "speaker": "patient",
+    "text": "It's not urgent."
+  },
+  {
+    "t": "01:00",
+    "speaker": "agent",
+    "text": "No problem."
+  },
+  {
+    "t": "01:01",
+    "speaker": "patient",
+    "text": "I just need to book a weekday visit and get on the calendar."
+  },
+  {
+    "t": "01:08",
+    "speaker": "agent",
+    "text": "Since it's not urgent and you just need a routine visit, would you like to book a general office visit?"
+  },
+  {
+    "t": "01:13",
+    "speaker": "agent",
+    "text": "We have openings for a routine office visit this Thursday, June 25."
+  },
+  {
+    "t": "01:14",
+    "speaker": "patient",
+    "text": "Yeah, that's fine."
+  },
+  {
+    "t": "01:16",
+    "speaker": "patient",
+    "text": "General office visit is fine."
+  },
+  {
+    "t": "01:33",
+    "speaker": "agent",
+    "text": "Would you prefer to see Dr. Kelly Noble or Dr. Zbigniew Lukoski, or is either one fine?"
+  },
+  {
+    "t": "01:41",
+    "speaker": "patient",
+    "text": "Either one's fine."
+  },
+  {
+    "t": "01:42",
+    "speaker": "patient",
+    "text": "Sorry, can we just grab whatever's earliest Thursday so I can lock it in?"
+  },
+  {
+    "t": "01:46",
+    "speaker": "patient",
+    "text": "Either one's fine."
+  },
+  {
+    "t": "01:47",
+    "speaker": "patient",
+    "text": "Sorry, can we just grab whatever's earliest Thursday so I can lock it in?"
+  },
+  {
+    "t": "01:59",
+    "speaker": "agent",
+    "text": "The earliest available slot is Thursday, June 25 at 10 a.m. with Dr. Kelly Noble."
+  },
+  {
+    "t": "02:05",
+    "speaker": "agent",
+    "text": "Would you like to book that time?"
+  },
+  {
+    "t": "02:08",
+    "speaker": "agent",
+    "text": "Your appointment is set for Thursday, June 25 at 10 a.m."
+  },
+  {
+    "t": "02:09",
+    "speaker": "patient",
+    "text": "Yes, please book that."
+  },
+  {
+    "t": "02:10",
+    "speaker": "patient",
+    "text": "Thursday at 10 with Dr. Noble."
+  },
+  {
+    "t": "02:12",
+    "speaker": "patient",
+    "text": "Um, do you need my phone number too?"
+  },
+  {
+    "t": "02:31",
+    "speaker": "agent",
+    "text": "Please bring your photo ID, insurance card, a list of your current medications, and any imaging discs you have."
+  },
+  {
+    "t": "02:38",
+    "speaker": "agent",
+    "text": "Would you like a text confirmation?"
+  }
+]

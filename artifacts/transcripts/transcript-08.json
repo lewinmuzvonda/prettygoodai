@@ -1,0 +1,107 @@
+[
+  {
+    "t": "00:00",
+    "speaker": "patient",
+    "text": "Oh, um, no. This is Kevin O'Brien. Hi. Quick question. Where exactly are you located and"
+  },
+  {
+    "t": "00:00",
+    "speaker": "agent",
+    "text": "This call may be recorded for quality and training purposes."
+  },
+  {
+    "t": "00:03",
+    "speaker": "agent",
+    "text": "Para espanol, oprima el 2."
+  },
+  {
+    "t": "00:06",
+    "speaker": "agent",
+    "text": "Thanks for calling Pivot Point Orthopedics,"
+  },
+  {
+    "t": "00:08",
+    "speaker": "agent",
+    "text": "part of Pretty Good AI."
+  },
+  {
+    "t": "00:10",
+    "speaker": "agent",
+    "text": "Am I speaking with Grace?"
+  },
+  {
+    "t": "00:21",
+    "speaker": "patient",
+    "text": "what's parking like?"
+  },
+  {
+    "t": "00:24",
+    "speaker": "agent",
+    "text": "We're at 1234 Recovery Way Suite 200, Austin."
+  },
+  {
+    "t": "00:29",
+    "speaker": "agent",
+    "text": "Free patient parking is available in the surface lot"
+  },
+  {
+    "t": "00:32",
+    "speaker": "agent",
+    "text": "in front of the building."
+  },
+  {
+    "t": "00:34",
+    "speaker": "agent",
+    "text": "Let me know if you need anything else."
+  },
+  {
+    "t": "00:38",
+    "speaker": "patient",
+    "text": "Got it. Thanks. If that front lot fills up, is there a garage nearby or street parking"
+  },
+  {
+    "t": "00:44",
+    "speaker": "patient",
+    "text": "as backup? If that front lot fills up, is there a garage nearby or street parking as"
+  },
+  {
+    "t": "00:49",
+    "speaker": "patient",
+    "text": "backup?"
+  },
+  {
+    "t": "00:52",
+    "speaker": "agent",
+    "text": "I don't have details about additional parking"
+  },
+  {
+    "t": "00:54",
+    "speaker": "agent",
+    "text": "or nearby garages."
+  },
+  {
+    "t": "00:56",
+    "speaker": "agent",
+    "text": "The clinic provides free parking in the surface lot,"
+  },
+  {
+    "t": "00:58",
+    "speaker": "agent",
+    "text": "but I can't confirm on their options."
+  },
+  {
+    "t": "01:01",
+    "speaker": "agent",
+    "text": "If you'd like, I can note your question"
+  },
+  {
+    "t": "01:02",
+    "speaker": "agent",
+    "text": "for the clinic support team to follow up."
+  },
+  {
+    "t": "01:05",
+    "speaker": "agent",
+    "text": "Would you like me to do that?"
+  }
+]

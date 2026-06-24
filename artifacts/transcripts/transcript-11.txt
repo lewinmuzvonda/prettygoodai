@@ -1,0 +1,35 @@
+[00:00] PATIENT: Hi, I'm not feeling well and I'm not really sure what I should do.
+[00:00] AGENT: This call may be recorded for quality and training purposes.
+[00:03] AGENT: Para espanol, oprima el 2.
+[00:06] AGENT: Thanks for calling Pivot Point Orthopedics,
+[00:08] AGENT: part of Pretty Good AI.
+[00:10] AGENT: Am I speaking with Grace?
+[00:17] PATIENT: I'm Linda Park.
+[00:25] AGENT: Thanks for letting me know, Linda.
+[00:27] AGENT: Are you calling for yourself or on behalf of someone else?
+[00:30] PATIENT: For myself, I've just been feeling generally unwell, kind of run down, and
+[00:36] PATIENT: I'm not sure what the next step should be.
+[00:40] AGENT: I understand, Linda, can you please provide your date
+[00:43] AGENT: of birth?
+[00:44] AGENT: Just to confirm, I have your name as Linda Park
+[00:46] PATIENT: It's August 19th, 1981.
+[00:58] AGENT: and your date of birth as August 19, 1981.
+[01:00] PATIENT: Yes, that's correct.
+[01:01] AGENT: Is that correct?
+[01:02] AGENT: If so, please spell your first and last name for me.
+[01:09] PATIENT: First name Linda, L-I-N-D-A, last name Park, P-A-R-K.
+[01:14] AGENT: Would you like to use your phone number to look up your record?
+[01:23] AGENT: If so, please tell me the number you have on file with us.
+[01:26] AGENT: If you're not sure, just let me know.
+[01:27] AGENT: I have your phone number as 805-555-0191
+[01:30] PATIENT: Yes, it should be plus 1-805-555-0191.
+[01:45] PATIENT: Yes, that's correct.
+[01:50] AGENT: and your date of birth as August 19, 1981.
+[01:55] AGENT: Is that correct?
+[01:57] AGENT: I can't proceed further right now,
+[02:00] PATIENT: I'm just feeling kind of run down and not sure if I should be seen or
+[02:03] PATIENT: if there's something you recommend I do next.
+[02:15] PATIENT: Okay, I'll stay on the line while you document that.
+[02:25] AGENT: but I can make sure our clinic support team follows up
+[02:27] AGENT: with you.
+[02:28] AGENT: Please stay on the line while I document your request.

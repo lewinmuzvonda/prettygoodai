@@ -1,0 +1,77 @@
+[
+  {
+    "t": "00:07",
+    "speaker": "agent",
+    "text": "Esta llamada puede ser grabada para motivos de calidad y entrenamiento. Para espa\u00f1ol, oprima el 2."
+  },
+  {
+    "t": "00:13",
+    "speaker": "agent",
+    "text": "Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. Am I speaking with grace?"
+  },
+  {
+    "t": "00:14",
+    "speaker": "patient",
+    "text": "Hi yeah I just \u2014 sorry \u2014 I need to book something this week, weekday's fine."
+  },
+  {
+    "t": "00:36",
+    "speaker": "agent",
+    "text": "Please provide your date of birth."
+  },
+  {
+    "t": "00:37",
+    "speaker": "patient",
+    "text": "Yeah, it\u2019s 1992-12-01."
+  },
+  {
+    "t": "00:56",
+    "speaker": "agent",
+    "text": "Thanks. What type of appointment do you need? Is this for a new patient consultation, a follow-up, a routine office visit, or something urgent?"
+  },
+  {
+    "t": "00:57",
+    "speaker": "patient",
+    "text": "Uh\u2014sorry, I don\u2019t really know the category. It\u2019s not urgent, I just need to book a weekday visit and get on the calendar."
+  },
+  {
+    "t": "01:14",
+    "speaker": "agent",
+    "text": "No problem. Since it's not urgent and you just need a routine visit, would you like to book a general office visit?"
+  },
+  {
+    "t": "01:14",
+    "speaker": "patient",
+    "text": "Yeah that\u2019s fine, general office visit is fine."
+  },
+  {
+    "t": "01:41",
+    "speaker": "agent",
+    "text": "We have openings for a routine office visit this Thursday, June 25th. Would you prefer to see Dr. Kelly Noble or Dr. Zbigniew Lukoski, or is either one fine?"
+  },
+  {
+    "t": "01:42",
+    "speaker": "patient",
+    "text": "Either one\u2019s fine\u2014sorry, can we just grab whatever\u2019s earliest Thursday so I can lock it in?"
+  },
+  {
+    "t": "01:42",
+    "speaker": "patient",
+    "text": "Either one\u2019s fine\u2014sorry, could we just grab whatever\u2019s earliest Thursday so I can lock it in?"
+  },
+  {
+    "t": "02:09",
+    "speaker": "patient",
+    "text": "Yes, please book that\u2014Thursday at 10 with Dr. Noble. Um, do you need my phone number too?"
+  },
+  {
+    "t": "02:09",
+    "speaker": "agent",
+    "text": "The earliest available slot is Thursday, June 25th at 10 a.m. with Dr. Kelly Noble. Would you like to book that time?"
+  },
+  {
+    "t": "02:42",
+    "speaker": "agent",
+    "text": "Your appointment is set for Thursday, June 25th at 10 a.m. Please bring your photo ID, insurance card, a list of your current medications, and any imaging discs you have. Would you like a text confirmation?"
+  }
+]

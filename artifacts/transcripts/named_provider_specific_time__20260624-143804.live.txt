@@ -1,0 +1,5 @@
+[00:07] AGENT: Esta llamada puede ser grabada para motivos de calidad y entrenamiento. Para Español, oprima el 2.
+[00:14] AGENT: Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. Am I speaking with Grace?
+[00:15] PATIENT: No, this is Sarah Whitfield. Hi, I'd like to see Dr. Patel on Thursday at 3 in the afternoon if that's possible.
+[00:40] AGENT: Thanks for letting me know, Sarah. I'll help you with scheduling. Dr. Patel isn't listed as a provider at Pivot Point Orthopedics. Our doctors are Dr. Hauser, Dr. Ross, and Dr. Berker. Would you like to see one of them instead?
+[00:41] PATIENT: Oh, that’s surprising. I’m specifically looking for Dr. Patel, so I’ll need to check I have the right office. Thanks for your help.

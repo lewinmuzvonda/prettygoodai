@@ -1,0 +1,177 @@
+[
+  {
+    "t": "00:00",
+    "speaker": "patient",
+    "text": "Hi, I'm not feeling well and I'm not really sure what I should do."
+  },
+  {
+    "t": "00:00",
+    "speaker": "agent",
+    "text": "This call may be recorded for quality and training purposes."
+  },
+  {
+    "t": "00:03",
+    "speaker": "agent",
+    "text": "Para espanol, oprima el 2."
+  },
+  {
+    "t": "00:06",
+    "speaker": "agent",
+    "text": "Thanks for calling Pivot Point Orthopedics,"
+  },
+  {
+    "t": "00:08",
+    "speaker": "agent",
+    "text": "part of Pretty Good AI."
+  },
+  {
+    "t": "00:10",
+    "speaker": "agent",
+    "text": "Am I speaking with Grace?"
+  },
+  {
+    "t": "00:17",
+    "speaker": "patient",
+    "text": "I'm Linda Park."
+  },
+  {
+    "t": "00:25",
+    "speaker": "agent",
+    "text": "Thanks for letting me know, Linda."
+  },
+  {
+    "t": "00:27",
+    "speaker": "agent",
+    "text": "Are you calling for yourself or on behalf of someone else?"
+  },
+  {
+    "t": "00:30",
+    "speaker": "patient",
+    "text": "For myself, I've just been feeling generally unwell, kind of run down, and"
+  },
+  {
+    "t": "00:36",
+    "speaker": "patient",
+    "text": "I'm not sure what the next step should be."
+  },
+  {
+    "t": "00:40",
+    "speaker": "agent",
+    "text": "I understand, Linda, can you please provide your date"
+  },
+  {
+    "t": "00:43",
+    "speaker": "agent",
+    "text": "of birth?"
+  },
+  {
+    "t": "00:44",
+    "speaker": "agent",
+    "text": "Just to confirm, I have your name as Linda Park"
+  },
+  {
+    "t": "00:46",
+    "speaker": "patient",
+    "text": "It's August 19th, 1981."
+  },
+  {
+    "t": "00:58",
+    "speaker": "agent",
+    "text": "and your date of birth as August 19, 1981."
+  },
+  {
+    "t": "01:00",
+    "speaker": "patient",
+    "text": "Yes, that's correct."
+  },
+  {
+    "t": "01:01",
+    "speaker": "agent",
+    "text": "Is that correct?"
+  },
+  {
+    "t": "01:02",
+    "speaker": "agent",
+    "text": "If so, please spell your first and last name for me."
+  },
+  {
+    "t": "01:09",
+    "speaker": "patient",
+    "text": "First name Linda, L-I-N-D-A, last name Park, P-A-R-K."
+  },
+  {
+    "t": "01:14",
+    "speaker": "agent",
+    "text": "Would you like to use your phone number to look up your record?"
+  },
+  {
+    "t": "01:23",
+    "speaker": "agent",
+    "text": "If so, please tell me the number you have on file with us."
+  },
+  {
+    "t": "01:26",
+    "speaker": "agent",
+    "text": "If you're not sure, just let me know."
+  },
+  {
+    "t": "01:27",
+    "speaker": "agent",
+    "text": "I have your phone number as 805-555-0191"
+  },
+  {
+    "t": "01:30",
+    "speaker": "patient",
+    "text": "Yes, it should be plus 1-805-555-0191."
+  },
+  {
+    "t": "01:45",
+    "speaker": "patient",
+    "text": "Yes, that's correct."
+  },
+  {
+    "t": "01:50",
+    "speaker": "agent",
+    "text": "and your date of birth as August 19, 1981."
+  },
+  {
+    "t": "01:55",
+    "speaker": "agent",
+    "text": "Is that correct?"
+  },
+  {
+    "t": "01:57",
+    "speaker": "agent",
+    "text": "I can't proceed further right now,"
+  },
+  {
+    "t": "02:00",
+    "speaker": "patient",
+    "text": "I'm just feeling kind of run down and not sure if I should be seen or"
+  },
+  {
+    "t": "02:03",
+    "speaker": "patient",
+    "text": "if there's something you recommend I do next."
+  },
+  {
+    "t": "02:15",
+    "speaker": "patient",
+    "text": "Okay, I'll stay on the line while you document that."
+  },
+  {
+    "t": "02:25",
+    "speaker": "agent",
+    "text": "but I can make sure our clinic support team follows up"
+  },
+  {
+    "t": "02:27",
+    "speaker": "agent",
+    "text": "with you."
+  },
+  {
+    "t": "02:28",
+    "speaker": "agent",
+    "text": "Please stay on the line while I document your request."
+  }
+]

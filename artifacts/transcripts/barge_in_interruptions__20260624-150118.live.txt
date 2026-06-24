@@ -1,0 +1,15 @@
+[00:07] AGENT: Esta llamada puede ser grabada para motivos de calidad y entrenamiento. Para español, oprima el 2.
+[00:13] AGENT: Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. Am I speaking with grace?
+[00:14] PATIENT: Hi yeah I just — sorry — I need to book something this week, weekday's fine.
+[00:36] AGENT: Please provide your date of birth.
+[00:37] PATIENT: Yeah, it’s 1992-12-01.
+[00:56] AGENT: Thanks. What type of appointment do you need? Is this for a new patient consultation, a follow-up, a routine office visit, or something urgent?
+[00:57] PATIENT: Uh—sorry, I don’t really know the category. It’s not urgent, I just need to book a weekday visit and get on the calendar.
+[01:14] AGENT: No problem. Since it's not urgent and you just need a routine visit, would you like to book a general office visit?
+[01:14] PATIENT: Yeah that’s fine, general office visit is fine.
+[01:41] AGENT: We have openings for a routine office visit this Thursday, June 25th. Would you prefer to see Dr. Kelly Noble or Dr. Zbigniew Lukoski, or is either one fine?
+[01:42] PATIENT: Either one’s fine—sorry, can we just grab whatever’s earliest Thursday so I can lock it in?
+[01:42] PATIENT: Either one’s fine—sorry, could we just grab whatever’s earliest Thursday so I can lock it in?
+[02:09] PATIENT: Yes, please book that—Thursday at 10 with Dr. Noble. Um, do you need my phone number too?
+[02:09] AGENT: The earliest available slot is Thursday, June 25th at 10 a.m. with Dr. Kelly Noble. Would you like to book that time?
+[02:42] AGENT: Your appointment is set for Thursday, June 25th at 10 a.m. Please bring your photo ID, insurance card, a list of your current medications, and any imaging discs you have. Would you like a text confirmation?

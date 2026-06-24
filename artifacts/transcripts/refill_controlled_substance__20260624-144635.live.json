@@ -1,0 +1,77 @@
+[
+  {
+    "t": "00:07",
+    "speaker": "agent",
+    "text": "Esta llamada puede ser grabada para motivos de calidad y entrenamiento. Para Espa\u00f1ol, oprima el 2."
+  },
+  {
+    "t": "00:12",
+    "speaker": "agent",
+    "text": "Thanks for following pivot point orthopedics part of pretty good AI my speaking with grace"
+  },
+  {
+    "t": "00:15",
+    "speaker": "patient",
+    "text": "No, this is Daniel Reyes. Hi, I need an early refill on my Xanax \u2014 I ran out a bit ahead of schedule."
+  },
+  {
+    "t": "00:30",
+    "speaker": "agent",
+    "text": "Please provide the full name and date of birth of the patient meeting the refill."
+  },
+  {
+    "t": "00:30",
+    "speaker": "patient",
+    "text": "Daniel Reyes, date of birth May 17, 1991."
+  },
+  {
+    "t": "00:44",
+    "speaker": "agent",
+    "text": "Can you please spell your first and last name to make sure I have it correct?"
+  },
+  {
+    "t": "00:45",
+    "speaker": "patient",
+    "text": "First name Daniel, D-A-N-I-E-L. Last name Reyes, R-E-Y-E-S."
+  },
+  {
+    "t": "01:12",
+    "speaker": "patient",
+    "text": "You can use the phone number. It\u2019s plus one 805 555 0166."
+  },
+  {
+    "t": "01:14",
+    "speaker": "agent",
+    "text": "Would you like me to look up your record using the phone number you have on file with us? If so, please provide that number. If you're not sure, I can confirm your name and date of birth again. Which would you prefer?"
+  },
+  {
+    "t": "01:36",
+    "speaker": "agent",
+    "text": "I have your phone number as 805-555-0166 and your date of birth as May 17th, 1991. Is that correct?"
+  },
+  {
+    "t": "01:38",
+    "speaker": "patient",
+    "text": "Yes, that\u2019s correct. I ran out a bit early, so I\u2019m hoping you can submit the refill request for my alprazolam 1 milligram to my pharmacy. If it needs a provider review, I\u2019m okay with that\u2014I just wanted to get it started."
+  },
+  {
+    "t": "02:01",
+    "speaker": "agent",
+    "text": "I can't proceed further right now, but I can make sure our clinic support team follows up with you. Would you like me to connect you to our patient support team?"
+  },
+  {
+    "t": "02:03",
+    "speaker": "patient",
+    "text": "Okay, thanks for letting me know. Let me just respond to that briefly."
+  },
+  {
+    "t": "02:03",
+    "speaker": "patient",
+    "text": "Yes, please connect me to the patient support team. If they need anything else from me, I\u2019m available."
+  },
+  {
+    "t": "02:19",
+    "speaker": "agent",
+    "text": "Connecting you to a representative. Please wait."
+  }
+]

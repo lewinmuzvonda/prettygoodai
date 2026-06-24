@@ -1,0 +1,192 @@
+[
+  {
+    "t": "00:00",
+    "speaker": "patient",
+    "text": "Hi, I'm a new patient and I'd like to book a checkup some weekday morning."
+  },
+  {
+    "t": "00:00",
+    "speaker": "agent",
+    "text": "This call may be recorded for quality and training purposes."
+  },
+  {
+    "t": "00:03",
+    "speaker": "agent",
+    "text": "Para espanol, oprima el 2."
+  },
+  {
+    "t": "00:06",
+    "speaker": "agent",
+    "text": "Thanks for calling Pivot Point Orthopedics,"
+  },
+  {
+    "t": "00:08",
+    "speaker": "agent",
+    "text": "part of Pretty Good AI."
+  },
+  {
+    "t": "00:10",
+    "speaker": "agent",
+    "text": "Am I speaking with Grace?"
+  },
+  {
+    "t": "00:18",
+    "speaker": "patient",
+    "text": "And no, this is Tendai Moyo."
+  },
+  {
+    "t": "00:22",
+    "speaker": "agent",
+    "text": "Thanks for letting me know, Tendai."
+  },
+  {
+    "t": "00:24",
+    "speaker": "agent",
+    "text": "Are you calling to schedule this appointment for yourself"
+  },
+  {
+    "t": "00:27",
+    "speaker": "agent",
+    "text": "or for someone else?"
+  },
+  {
+    "t": "00:30",
+    "speaker": "agent",
+    "text": "Please provide your date of birth."
+  },
+  {
+    "t": "00:30",
+    "speaker": "patient",
+    "text": "For myself, just a routine checkup, no urgent symptoms."
+  },
+  {
+    "t": "00:40",
+    "speaker": "patient",
+    "text": "It's March 12th, 1985."
+  },
+  {
+    "t": "00:47",
+    "speaker": "agent",
+    "text": "Just to confirm, I have your name as Tendai Moyo"
+  },
+  {
+    "t": "00:50",
+    "speaker": "agent",
+    "text": "and your date of birth as March 12, 1985."
+  },
+  {
+    "t": "00:53",
+    "speaker": "agent",
+    "text": "Is that correct?"
+  },
+  {
+    "t": "00:54",
+    "speaker": "agent",
+    "text": "If so, could you please spell your first and last name"
+  },
+  {
+    "t": "00:57",
+    "speaker": "agent",
+    "text": "for me?"
+  },
+  {
+    "t": "01:00",
+    "speaker": "patient",
+    "text": "Yes, that's correct. First name Tendai, T-E-N-D-A-I. Last name Moyo, M-O-Y-O."
+  },
+  {
+    "t": "01:00",
+    "speaker": "agent",
+    "text": "Would you like to use your phone number to look up your record?"
+  },
+  {
+    "t": "01:09",
+    "speaker": "patient",
+    "text": "Yes, my phone number is plus 1-805-555-0142."
+  },
+  {
+    "t": "01:16",
+    "speaker": "agent",
+    "text": "If so, please provide the number you have on file with us."
+  },
+  {
+    "t": "01:20",
+    "speaker": "agent",
+    "text": "If you're not sure, just let me know."
+  },
+  {
+    "t": "01:31",
+    "speaker": "agent",
+    "text": "I have your phone number as 805-555-0142"
+  },
+  {
+    "t": "01:39",
+    "speaker": "patient",
+    "text": "Yes, that's correct. A weekday morning works well for me."
+  },
+  {
+    "t": "01:39",
+    "speaker": "agent",
+    "text": "and your date of birth as March 12, 1985."
+  },
+  {
+    "t": "01:42",
+    "speaker": "agent",
+    "text": "Is that correct?"
+  },
+  {
+    "t": "01:52",
+    "speaker": "agent",
+    "text": "I can't perceive further right now,"
+  },
+  {
+    "t": "01:55",
+    "speaker": "agent",
+    "text": "but I can make sure our clinic support team follows up"
+  },
+  {
+    "t": "01:57",
+    "speaker": "agent",
+    "text": "with you."
+  },
+  {
+    "t": "01:58",
+    "speaker": "agent",
+    "text": "Please hold on while I document your request for a weekday"
+  },
+  {
+    "t": "02:00",
+    "speaker": "agent",
+    "text": "morning checkup."
+  },
+  {
+    "t": "02:02",
+    "speaker": "agent",
+    "text": "Connecting you to a representative."
+  },
+  {
+    "t": "02:04",
+    "speaker": "agent",
+    "text": "Please wait."
+  },
+  {
+    "t": "02:06",
+    "speaker": "agent",
+    "text": "Hello, you've reached the Pretty Good AI test line."
+  },
+  {
+    "t": "02:09",
+    "speaker": "patient",
+    "text": "Yes, that's correct."
+  },
+  {
+    "t": "02:09",
+    "speaker": "agent",
+    "text": "Goodbye."
+  },
+  {
+    "t": "02:16",
+    "speaker": "patient",
+    "text": "Yes, my phone number is plus 1-805-555-0142."
+  }
+]

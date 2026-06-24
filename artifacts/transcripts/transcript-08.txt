@@ -1,0 +1,21 @@
+[00:00] PATIENT: Oh, um, no. This is Kevin O'Brien. Hi. Quick question. Where exactly are you located and
+[00:00] AGENT: This call may be recorded for quality and training purposes.
+[00:03] AGENT: Para espanol, oprima el 2.
+[00:06] AGENT: Thanks for calling Pivot Point Orthopedics,
+[00:08] AGENT: part of Pretty Good AI.
+[00:10] AGENT: Am I speaking with Grace?
+[00:21] PATIENT: what's parking like?
+[00:24] AGENT: We're at 1234 Recovery Way Suite 200, Austin.
+[00:29] AGENT: Free patient parking is available in the surface lot
+[00:32] AGENT: in front of the building.
+[00:34] AGENT: Let me know if you need anything else.
+[00:38] PATIENT: Got it. Thanks. If that front lot fills up, is there a garage nearby or street parking
+[00:44] PATIENT: as backup? If that front lot fills up, is there a garage nearby or street parking as
+[00:49] PATIENT: backup?
+[00:52] AGENT: I don't have details about additional parking
+[00:54] AGENT: or nearby garages.
+[00:56] AGENT: The clinic provides free parking in the surface lot,
+[00:58] AGENT: but I can't confirm on their options.
+[01:01] AGENT: If you'd like, I can note your question
+[01:02] AGENT: for the clinic support team to follow up.
+[01:05] AGENT: Would you like me to do that?

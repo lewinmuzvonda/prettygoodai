@@ -1,0 +1,177 @@
+[
+  {
+    "t": "00:00",
+    "speaker": "patient",
+    "text": "Oh, um, no, this is Aisha Rahman."
+  },
+  {
+    "t": "00:00",
+    "speaker": "agent",
+    "text": "This call may be recorded for quality and training purposes."
+  },
+  {
+    "t": "00:03",
+    "speaker": "agent",
+    "text": "Para espanol, oprima el 2."
+  },
+  {
+    "t": "00:06",
+    "speaker": "agent",
+    "text": "Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI."
+  },
+  {
+    "t": "00:10",
+    "speaker": "agent",
+    "text": "Am I speaking with Grace?"
+  },
+  {
+    "t": "00:16",
+    "speaker": "patient",
+    "text": "Hi, do you accept Blue Shield PPO?"
+  },
+  {
+    "t": "00:19",
+    "speaker": "patient",
+    "text": "I want to check before I book."
+  },
+  {
+    "t": "00:23",
+    "speaker": "agent",
+    "text": "Can you please provide your full date of birth?"
+  },
+  {
+    "t": "00:26",
+    "speaker": "patient",
+    "text": "Sure, it's October 5th, 1988."
+  },
+  {
+    "t": "00:30",
+    "speaker": "agent",
+    "text": "Just to confirm, I have your name as Ayesha Rahman, and your date of birth as October"
+  },
+  {
+    "t": "00:31",
+    "speaker": "patient",
+    "text": "Yes, that's correct."
+  },
+  {
+    "t": "00:41",
+    "speaker": "agent",
+    "text": "5, 1988."
+  },
+  {
+    "t": "00:43",
+    "speaker": "agent",
+    "text": "Is that correct?"
+  },
+  {
+    "t": "00:44",
+    "speaker": "agent",
+    "text": "If so, we can continue."
+  },
+  {
+    "t": "00:45",
+    "speaker": "agent",
+    "text": "If not, please spell your full name for me."
+  },
+  {
+    "t": "00:52",
+    "speaker": "patient",
+    "text": "So, do you accept Blue Shield PPO, yes or no?"
+  },
+  {
+    "t": "00:58",
+    "speaker": "agent",
+    "text": "Let me check if Pivot Point Orthopedics accepts Blue Shield PPO."
+  },
+  {
+    "t": "01:01",
+    "speaker": "patient",
+    "text": "Okay, thanks for checking."
+  },
+  {
+    "t": "01:02",
+    "speaker": "agent",
+    "text": "One moment."
+  },
+  {
+    "t": "01:06",
+    "speaker": "patient",
+    "text": "I'll wait for your answer."
+  },
+  {
+    "t": "01:08",
+    "speaker": "patient",
+    "text": "Okay, thanks for checking."
+  },
+  {
+    "t": "01:10",
+    "speaker": "patient",
+    "text": "I'll wait for your answer."
+  },
+  {
+    "t": "01:13",
+    "speaker": "agent",
+    "text": "I'm still checking on Blue Shield PPO for you."
+  },
+  {
+    "t": "01:15",
+    "speaker": "agent",
+    "text": "I'll let you know as soon as I have an answer."
+  },
+  {
+    "t": "01:20",
+    "speaker": "patient",
+    "text": "That's it. I'll hold."
+  },
+  {
+    "t": "01:24",
+    "speaker": "agent",
+    "text": "Thanks for your patience."
+  },
+  {
+    "t": "01:25",
+    "speaker": "agent",
+    "text": "I'm still looking into whether Blue Shield PPO is accepted."
+  },
+  {
+    "t": "01:28",
+    "speaker": "agent",
+    "text": "I'll update you as soon as I have the answer."
+  },
+  {
+    "t": "01:33",
+    "speaker": "patient",
+    "text": "No problem. I'll stay on the line a bit longer."
+  },
+  {
+    "t": "01:38",
+    "speaker": "agent",
+    "text": "Understood."
+  },
+  {
+    "t": "01:39",
+    "speaker": "agent",
+    "text": "I'm still working on your request, and we'll let you know as soon as I have an update."
+  },
+  {
+    "t": "01:46",
+    "speaker": "patient",
+    "text": "Can you confirm yes or no right now? If not, I can call back later."
+  },
+  {
+    "t": "01:53",
+    "speaker": "agent",
+    "text": "I don't have a confirmed answer about Blue Shield PPO acceptance at this moment."
+  },
+  {
+    "t": "01:58",
+    "speaker": "agent",
+    "text": "You can call back later, or I can have the office follow up with you as soon as possible."
+  },
+  {
+    "t": "02:02",
+    "speaker": "agent",
+    "text": "Would you like a call back?"
+  }
+]

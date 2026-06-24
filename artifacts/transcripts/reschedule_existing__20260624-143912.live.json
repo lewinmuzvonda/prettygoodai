@@ -1,0 +1,77 @@
+[
+  {
+    "t": "00:06",
+    "speaker": "agent",
+    "text": "Esta llamada puede ser grabada para motivos de calidad y entrenamiento. Para espa\u00f1ol, oprima el 2."
+  },
+  {
+    "t": "00:13",
+    "speaker": "agent",
+    "text": "Thanks for calling Pivot Point Orthopedics. Part of Pretty Good AI. Am I speaking with grace?"
+  },
+  {
+    "t": "00:14",
+    "speaker": "patient",
+    "text": "Hi, I need to move my appointment this Wednesday to next Monday if I can. Are you able to help with that?"
+  },
+  {
+    "t": "00:27",
+    "speaker": "agent",
+    "text": "Can you please provide your date of birth?"
+  },
+  {
+    "t": "00:27",
+    "speaker": "patient",
+    "text": "Yeah, it\u2019s November 2, 1974."
+  },
+  {
+    "t": "00:49",
+    "speaker": "agent",
+    "text": "It looks like you don't have any upcoming appointments scheduled right now. Would you like me to help you book one for next Monday?"
+  },
+  {
+    "t": "00:55",
+    "speaker": "patient",
+    "text": "Oh, that\u2019s odd\u2014let me think about the best way to respond."
+  },
+  {
+    "t": "00:55",
+    "speaker": "patient",
+    "text": "That\u2019s strange\u2014I was supposed to be in this Wednesday at 2. If it\u2019s not showing, yeah, please book me for next"
+  },
+  {
+    "t": "00:58",
+    "speaker": "agent",
+    "text": "Take your time."
+  },
+  {
+    "t": "00:59",
+    "speaker": "patient",
+    "text": "I was definitely scheduled Wednesday at 2, but if you can\u2019t see it, let\u2019s just get Monday set up instead. What times do you have"
+  },
+  {
+    "t": "01:01",
+    "speaker": "agent",
+    "text": "if you'd like."
+  },
+  {
+    "t": "01:04",
+    "speaker": "patient",
+    "text": "Okay, let\u2019s sort this out quickly so you can get me on the books for Monday."
+  },
+  {
+    "t": "01:04",
+    "speaker": "patient",
+    "text": "I was booked for this Wednesday at 2, so if it\u2019s not showing on your end, I still need to get in Monday. What times do you have available then?"
+  },
+  {
+    "t": "01:28",
+    "speaker": "agent",
+    "text": "I can help you book a new appointment for Monday. Is this visit for a general office visit, or is there a specific reason you'd like to be seen?"
+  },
+  {
+    "t": "01:29",
+    "speaker": "patient",
+    "text": "Same reason as the appointment I was supposed to have Wednesday. I just need to see the provider. What times do you have Monday?"
+  }
+]

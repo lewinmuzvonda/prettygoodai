@@ -1,0 +1,35 @@
+[00:00] PATIENT: Oh, um, no, this is Aisha Rahman.
+[00:00] AGENT: This call may be recorded for quality and training purposes.
+[00:03] AGENT: Para espanol, oprima el 2.
+[00:06] AGENT: Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI.
+[00:10] AGENT: Am I speaking with Grace?
+[00:16] PATIENT: Hi, do you accept Blue Shield PPO?
+[00:19] PATIENT: I want to check before I book.
+[00:23] AGENT: Can you please provide your full date of birth?
+[00:26] PATIENT: Sure, it's October 5th, 1988.
+[00:30] AGENT: Just to confirm, I have your name as Ayesha Rahman, and your date of birth as October
+[00:31] PATIENT: Yes, that's correct.
+[00:41] AGENT: 5, 1988.
+[00:43] AGENT: Is that correct?
+[00:44] AGENT: If so, we can continue.
+[00:45] AGENT: If not, please spell your full name for me.
+[00:52] PATIENT: So, do you accept Blue Shield PPO, yes or no?
+[00:58] AGENT: Let me check if Pivot Point Orthopedics accepts Blue Shield PPO.
+[01:01] PATIENT: Okay, thanks for checking.
+[01:02] AGENT: One moment.
+[01:06] PATIENT: I'll wait for your answer.
+[01:08] PATIENT: Okay, thanks for checking.
+[01:10] PATIENT: I'll wait for your answer.
+[01:13] AGENT: I'm still checking on Blue Shield PPO for you.
+[01:15] AGENT: I'll let you know as soon as I have an answer.
+[01:20] PATIENT: That's it. I'll hold.
+[01:24] AGENT: Thanks for your patience.
+[01:25] AGENT: I'm still looking into whether Blue Shield PPO is accepted.
+[01:28] AGENT: I'll update you as soon as I have the answer.
+[01:33] PATIENT: No problem. I'll stay on the line a bit longer.
+[01:38] AGENT: Understood.
+[01:39] AGENT: I'm still working on your request, and we'll let you know as soon as I have an update.
+[01:46] PATIENT: Can you confirm yes or no right now? If not, I can call back later.
+[01:53] AGENT: I don't have a confirmed answer about Blue Shield PPO acceptance at this moment.
+[01:58] AGENT: You can call back later, or I can have the office follow up with you as soon as possible.
+[02:02] AGENT: Would you like a call back?

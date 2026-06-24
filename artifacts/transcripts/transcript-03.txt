@@ -1,0 +1,14 @@
+[00:00] PATIENT: Hi, I'd like to see Dr. Patel on Thursday at 3 in the afternoon if that's possible.
+[00:00] AGENT: This call may be recorded for quality and training purposes.
+[00:03] AGENT: Para Español, oprima el 2.
+[00:06] AGENT: Thanks for calling Pivot Point Orthopedics,
+[00:08] AGENT: part of Pretty Good AI.
+[00:10] AGENT: Am I speaking with Grace?
+[00:23] AGENT: Thanks for letting me know, Sarah.
+[00:25] AGENT: I'll help you with scheduling.
+[00:27] AGENT: Dr. Patel isn't listed as a provider
+[00:29] AGENT: at Pivot Point Orthopedics.
+[00:30] PATIENT: Oh, that's surprising, I'm specifically looking for Dr. Patel, so I'll need to check I have
+[00:31] AGENT: Our doctors are Dr. Hauser, Dr. Ross, and Dr. Bricker.
+[00:35] AGENT: Would you like to see one of them instead?
+[00:45] PATIENT: the right office.
